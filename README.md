@@ -2,7 +2,7 @@
 
 **Civil Engineer & Project Manager**
 
-Civil Engineer and Project Manager with 13+ years of experience in structural design, engineering studies, infrastructure projects and site management.
+Civil Engineer and Project Manager with 15 years of experience in structural design, engineering studies, infrastructure projects and site management.
 
 Currently working as a Project Manager at **Tozzi Green Hydro Madagascar**, with a focus on civil infrastructure projects.
 
